@@ -1,0 +1,9 @@
+{
+  "name": "slo-alert-builder",
+  "version": "1.0.0",
+  "description": "Turns a reliability target into an error budget and tested Prometheus alert rules",
+  "type": "module",
+  "license": "MIT",
+  "author": "Ajay Dhage (https://ajaydhage.pages.dev)",
+  "scripts": { "test": "node --test", "build": "node build.mjs", "rules": "node scripts/write-rules.mjs" }
+}
